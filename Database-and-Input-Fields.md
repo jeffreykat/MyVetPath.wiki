@@ -1,6 +1,7 @@
 The decisions regarding the input fields on the "Create Submissions" screen is based on the contents of the SQLite tables. Essentially, each attribute in the table will be captured by some input in this screen.
 
 These attributes in the submission table will need some form of input field:
+* Client ID -  A foreign key from the Client table to determining which client has created the report. (EditText... or should we capture this automatically if the user is logged in?)
 
 * Group Name - A foreign key from the Group table which holds what group this submission is apart of.
 Defaulted to blank (EditText).
