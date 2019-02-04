@@ -30,3 +30,38 @@ as ”YYYY/MM/DD HH:MM”
 submission have been finished. Formated as ”YYYY/MM/DD HH:MM”.
 
 * Status Flag - Wasn't in data dictionary, but probably status of whether or not the submission was sent to the server.
+
+These attributes in the Sample table will need some sort of input fields:
+* Location of Sample - A varchar(255) value which contains the information of where the sample was taken from. For example Right leg, or blood from mouth. (EditText)
+
+* Number of Sample - An integer representing the amount of a sample taken. (EditText that only takes numbers as input)
+
+* Sample Collection Date - A date value representing when the sample was collected. Formatted as ”YYYY/MM/DD”. (DatePickerDialog)
+
+* Name of the sample - A varchar(30) representing the name of the sample (EditText)
+
+These attributes in the Sample table won't need some sort of input fields:
+* Sample ID - A primary key in the form of an integer value. Generated with a running total on the SQLite
+Database.
+
+* Internal ID - A foreign key from the Submission table. Also a primary key in combination with Sample ID.
+
+These attributes in the Sick Element table will need some sort of input fields:
+* Sick Element Name - A varchar(30) value contain a Client created name for the animal. (EditText)
+
+* Species - A varchar(30) value containing what species the animal is. (EditText)
+
+* Sex - A varchar(1) value containing the sex of the animal. M for male, and F, for female (Spinner?)
+
+* Euthanized - A binary value representing if the animal is euthanized or not.
+
+* Date of Birth - A date value representing the birthday of the animal. Formated as ”YYYY/MM/DD”. (DatePickerDialog)
+
+* Date of Death - A date value representing the date of death for the animal. Formated as ”YYYY/MM/DD” (DatePickerDialog)
+
+These attributes in the Sick Element table won't need some sort of input fields:
+* Sick Element ID - A primary key, an integer value which is generated with a running total on the SQLite
+database.
+ 
+* Internal ID - A foreign key from the submission table. A primary key in combination with the Sick Element
+ID.
